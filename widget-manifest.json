@@ -1,0 +1,15 @@
+{
+    "widget_name": "pro-services-quotes-react-17-Jan-25",
+    "widget_version": "1.0.0",
+    "scopes": [
+      "ZohoCRM.modules.READ",
+      "ZohoCRM.modules.CREATE",
+      "ZohoCRM.modules.UPDATE"
+    ],
+    
+    "location": {
+      "page": "Fence_Quote_Requests",
+      "view": "DetailView"
+    },
+    "url": "index.html"
+  }
